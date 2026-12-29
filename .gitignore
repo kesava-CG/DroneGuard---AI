@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large local datasets, model weights, and unused videos
+data/
+models/yolo11n.pt
+outputs/videos/
+outputs/detections/*.mp4
+
+# Published milestone tables, logs, and evaluation artifacts
+outputs/**/*.csv
+outputs/**/*.json
+outputs/**/*.jsonl
+outputs/**/*.txt
+
+# Keep the published query artifacts required by the deployed app
+!outputs/index/uav0000086_00000_v_frame_index.sqlite
+!outputs/tracking/uav0000086_00000_v_sample100_tracking.mp4
